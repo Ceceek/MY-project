@@ -1,9 +1,7 @@
-# Landmark Technologies.
 
 
 A full-stack web application for Landmark Technologies — an online DevOps and AI training platform.
 
-![Landmark Technologies](public/logo.png)
 
 ## Tech Stack
 
